@@ -5,6 +5,12 @@ contain the code, recipes, source locks, history records and evaluation. Built p
 
 ## Unreleased
 
+### Added
+* **New web pack `ms-graph`** (snapshot 2026-12-28, 3 pages): the Microsoft Graph best practices (paging, evolvable
+  enumerations and the `Prefer` header) and the `signIn` resource in v1.0 and in beta. The pages are listed in the
+  recipe, because discovery removes the `view` query that tells the two versions of a resource page apart. The build
+  validates with 0 errors; `history/ms-graph/2026-12-28.json` is added. No evaluation questions or visual review yet.
+
 ## 0.1.2 (2026-11-25)
 
 ### Changed (web packs, snapshot 2026-11-25)
