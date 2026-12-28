@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "pack_id": "ms-graph",
+  "document_id": "ms-graph:2026-12-28",
+  "edition_id": "2026-12-28",
+  "recorded_at": "2026-12-28T15:02:47Z",
+  "built_at": "2026-12-28T15:02:47Z",
+  "units": [
+    {
+      "unit_id": "graph-best-practices",
+      "title": "Best practices for working with Microsoft Graph",
+      "redacted": false,
+      "url": "https://learn.microsoft.com/en-us/graph/best-practices-concept",
+      "git_commit_id": "4129ab4d535a3307f2b7f621386eeadda5ebed35",
+      "updated_at": "2026-10-10T00:49:00Z",
+      "ms_date": "2024-11-07T00:00:00Z",
+      "document_id": "ad5cf072-5b76-8cbf-1835-9142257850bb",
+      "intro_hash": "4294533ed26ee8fac2a9e870e2fd8a0e2214b9b0033a8e57a1c453bec91912bb",
+      "sections": [
+        {
+          "id": "graph-best-practices.use-graph-explorer-to-get-to-know-the-api",
+          "title": "Use Graph Explorer to get to know the API",
+          "hash": "494f70955f24d5ea80a649f12256c25ca65cd6fa4c83034aba3476ea2d7070d6"
+        },
+        {
+          "id": "graph-best-practices.authentication",
+          "title": "Authentication",
+          "hash": "baf61edf200461d51e26dc79974a0d23503261e32be6c082e77281c7c833c35f"
+        },
+        {
+          "id": "graph-best-practices.consent-and-authorization",
+          "title": "Consent and authorization",
+          "hash": "518913e3a2a9ac05345528e506054d355d49be1c18c823c3873bc867d5fb8bb5"
+        },
+        {
+          "id": "graph-best-practices.handle-responses-effectively",
+          "title": "Handle responses effectively",
+          "hash": "566f20e4e101994e4afbe600dc391ed3af026e520ba75c9e2566b40a4d54bb1a"
+        },
+        {
+          "id": "graph-best-practices.pagination",
+          "title": "Pagination",
+          "hash": "64231c4bbad00cc173bf12c5042e0fa7cbdffd9c405cfac3e6dbaa115712df00"
+        },
+        {
+          "id": "graph-best-practices.handling-expected-errors",
+          "title": "Handling expected errors",
+          "hash": "7de34f8e9ef52ef8ba620bdec518eebb37cf096c180a499231da4ed9c4434ac0"
+        },
+        {
+          "id": "graph-best-practices.handling-future-members-in-evolvable-enumerations",
+          "title": "Handling future members in evolvable enumerations",
+          "hash": "13874ce9dc63c5b46766fa65d86bd6920b08e3b8d718e49fdb865899eb28a3a3"
+        },
+        {
+          "id": "graph-best-practices.storing-data-locally",
+          "title": "Storing data locally",
+          "hash": "a87fd042e6213c0f8f147a28367f6560840d1c02fdc906f397bd797ae3745dae"
+        },
+        {
+          "id": "graph-best-practices.optimizations",
+          "title": "Optimizations",
+          "hash": "a69f4e95dbb9001f9bb28e7e64ee9dc54a490d56e0793fc7a9851a4a9691fd04"
+        },
+        {
+          "id": "graph-best-practices.use-projections",
+          "title": "Use projections",
+          "hash": "5fa550fea5f560e2c28e6f8b92181ae16109f659ca80e16f9cdffa22114ef926"
+        },
+        {
+          "id": "graph-best-practices.getting-minimal-responses",
+          "title": "Getting minimal responses",
+          "hash": "a7873a3b6e60428cf7f4ff7df02e4897642b4543424027095f60f50af0940e5f"
+        },
+        {
+          "id": "graph-best-practices.track-changes-delta-query-and-webhook-notifications",
+          "title": "Track changes: delta query and webhook notifications",
+          "hash": "17168b0a88cf5104b4f7db353e99d409d8bf753455137e377664a8794b4b2442"
+        },
+        {
+          "id": "graph-best-practices.using-webhooks-and-delta-query-together",
+          "title": "Using webhooks and delta query together",
+          "hash": "7134daa4a47e150591b791dfb70f51512ae6425b2290184d239506c020d8be61"
+        },
+        {
+          "id": "graph-best-practices.batching",
+          "title": "Batching",
+          "hash": "0922de6c62852e7ef947831259ec9eb81abc7ff825b0f93022257e41718f4d8e"
+        },
+        {
+          "id": "graph-best-practices.reliability-and-support",
+          "title": "Reliability and support",
+          "hash": "8e37bcd666b2da7a2cffe87dbf9701d7e76a2bac416106abf602f0345d29ed21"
+        }
+      ]
+    },
+    {
+      "unit_id": "graph-v1-resource-signin",
+      "title": "signIn resource type",
+      "redacted": false,
+      "url": "https://learn.microsoft.com/en-us/graph/api/resources/signin?view=graph-rest-1.0",
+      "git_commit_id": "e8eace7fa9bfa9e7afacfe9f5dec1ba42ffd493f",
+      "updated_at": "2025-12-03T00:23:00Z",
+      "ms_date": "2025-11-28T00:00:00Z",
+      "document_id": "61cf8069-b779-ea2a-c02a-c8efd2e18019",
+      "intro_hash": "f1c618814b7903bc45bbbece512fb019d230e081b6a613a819b8a99cf94ace33",
+      "sections": [
+        {
+          "id": "graph-v1-resource-signin.methods",
+          "title": "Methods",
+          "hash": "79a428ab44a3dfdb4413513e7d6c6fef1add3e28a7a78ac1a9b6c45da1220e2d"
+        },
+        {
+          "id": "graph-v1-resource-signin.properties",
+          "title": "Properties",
+          "hash": "27325b70129df65e1eddfe0e83ecdf473cc646a34cd2ea1a0c4b6f493169a07a"
+        },
+        {
+          "id": "graph-v1-resource-signin.relationships",
+          "title": "Relationships",
+          "hash": "5c71cccf60d90da11e346de227138f52ed0a3d2e2d4ae04cfa69edddb091c9e7"
+        },
+        {
+          "id": "graph-v1-resource-signin.json-representation",
+          "title": "JSON representation",
+          "hash": "5d03dc7dba99b681c3cab7d5ab5be8888b200a5c890272b0a7245d5d4ec73dca"
+        }
+      ]
+    },
+    {
+      "unit_id": "graph-beta-resource-signin",
+      "title": "signIn resource type",
+      "redacted": false,
+      "url": "https://learn.microsoft.com/en-us/graph/api/resources/signin?view=graph-rest-beta",
+      "git_commit_id": "90099390ec18119febb9a7de861f199137d3892f",
+      "updated_at": "2026-05-12T00:36:00Z",
+      "ms_date": "2025-11-27T00:00:00Z",
+      "document_id": "60e7c8c9-8f24-f7b9-f275-59699e748383",
+      "intro_hash": "2fec990bc8014536158e9c3e04d904b62221b2138242b91fc6c7552f3867942b",
+      "sections": [
+        {
+          "id": "graph-beta-resource-signin.methods",
+          "title": "Methods",
+          "hash": "bf179b93ea071719a7066f5af2d4e45d2945ef6fd994ca1faa44c758af596eda"
+        },
+        {
+          "id": "graph-beta-resource-signin.properties",
+          "title": "Properties",
+          "hash": "6daab7b38ef593406cc73baa8cc79df93266ea6bdad852206e75c4b4456cfb70"
+        },
+        {
+          "id": "graph-beta-resource-signin.relationships",
+          "title": "Relationships",
+          "hash": "f391dfbb7bd172ec5be9125ba3a389d06d2e3194aec8b47bafcea87a37bbc361"
+        },
+        {
+          "id": "graph-beta-resource-signin.json-representation",
+          "title": "JSON representation",
+          "hash": "45aff7350e29f52e19d51ba0b6f162f1d7161ed770898fe0bfa4af25ba46d5b0"
+        },
+        {
+          "id": "graph-beta-resource-signin.related-content",
+          "title": "Related content",
+          "hash": "7b8d36b779c89a324c28b467c7f0c75afdb1a2992f0c4b66f912c1adb44b09a7"
+        }
+      ]
+    }
+  ]
+}

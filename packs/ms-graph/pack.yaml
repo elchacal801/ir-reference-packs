@@ -1,0 +1,69 @@
+# Reference-pack contract: Microsoft Learn: Microsoft Graph pages for reading saved list responses. Validated against schemas/pack.schema.json.
+schema_version: "1.0.0"
+pack_id: ms-graph
+pack_version: "0.1.0"
+title: "Microsoft Learn: Microsoft Graph pages for reading saved list responses"
+description: >-
+  Microsoft Learn pages that say what a saved Microsoft Graph list response holds and leaves out: the best practices
+  (paging, evolvable enumerations and the Prefer request header) and the signIn resource in v1.0 and in beta.
+  Captured as HTML on 2026-12-28; each page's source commit and update time are recorded so later changes can be
+  detected. The pages are listed in recipe.yaml.
+source:
+  title: "Microsoft Learn: Microsoft Graph best practices and signIn resource (v1.0 and beta)"
+  authors: []
+  publisher: "Microsoft"
+  url: "https://learn.microsoft.com/en-us/graph/best-practices-concept"
+  landing_page: "https://learn.microsoft.com/en-us/graph/"
+  edition: "Microsoft Learn snapshot 2026-12-28"
+  edition_identifier: "2026-12-28"
+  publication_date: null   # continuously updated web documentation; per-article update times are in sources.lock.json
+  retrieval_date: "2026-12-28"
+  inputs:                   # one locked input per page: recipe.yaml and sources.lock.json list them
+    - source_id: ms-graph/snapshot/2026-12-28
+      role: authoritative
+  notes: >-
+    Vendor documentation that changes frequently. Pages of the beta API are subject to change without notice; check
+    `irpacks check-updates ms-graph` before relying on a property or an enumeration member.
+recipe: recipe.yaml
+rights: rights.yaml
+citation:
+  scheme: section_anchor
+  locator: "published article URL with the section's heading anchor, the article's last update time and source commit"
+  format: "Microsoft, “{article}”, “{section}”, Microsoft Learn (updated {updated_at}; source commit {commit}), {url}#{anchor}"
+  notes: "Web articles are not paginated; never cite page numbers for this pack."
+applicability:
+  - incident-response
+  - identity
+  - entra-id
+  - microsoft-365
+retrieval:
+  source_aliases:
+    - "Microsoft Graph"
+    - "Microsoft Graph API"
+    - "Graph API"
+authority_class: vendor_documentation
+owner:
+  name: "Diego Parra"
+  role: maintainer
+  contact: null
+review:
+  state: automated_checks_only
+  date: "2026-12-28"
+  reviewers: ["Claude (AI agent) - automated checks; not a human review"]
+  notes: "Maintainer review pending."
+superseded:
+  state: false
+  by: null
+  supersedes: null
+  notes: "Web documentation: superseded continuously by later revisions of each article. See the update workflow."
+distribution:
+  content_license: null
+  content_license_url: null
+  rights_basis: >-
+    Maintainer decision (2026-10-25): Microsoft Learn articles are treated as publicly redistributable with
+    attribution, like the MicrosoftDocs repositories that state a license (CC BY 4.0 for documentation in azure-docs
+    and microsoft-365-docs; MIT in entra-docs). The source repository of each article is named in source-map.json
+    (original_content_git_url); for most docsets it is not public, so no license file was read for them.
+  local_policy: complete_local_build
+  public_policy: allowlisted_subset
+  source_bytes_in_public_archive: false

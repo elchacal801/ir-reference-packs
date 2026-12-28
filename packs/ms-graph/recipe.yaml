@@ -1,0 +1,37 @@
+# Build recipe for the ms-graph pack: the Microsoft Graph pages that say how a saved list response is read, captured
+# as HTML snapshots from Microsoft Learn. git_commit_id / updated_at / ms.date are recorded in sources.lock.json and
+# drive change detection (irpacks check-updates).
+#
+# The pages are listed here and not discovered: a resource page has one address for v1.0 and beta, told apart by the
+# query `view`, which discovery removes from an address (irpacks.discover._canonical).
+route: learn_html_pages
+inputs:
+  snapshot: "2026-12-28"
+artifacts:
+  - source_id: ms-graph/concepts/best-practices/2026-12-28
+    role: authoritative
+    unit_id: graph-best-practices
+    url: https://learn.microsoft.com/en-us/graph/best-practices-concept
+    local_path: input/ms-graph/2026-12-28/concepts/best-practices.html
+    media_type: text/html
+  - source_id: ms-graph/api-v1/resource-signin/2026-12-28
+    role: authoritative
+    unit_id: graph-v1-resource-signin
+    url: https://learn.microsoft.com/en-us/graph/api/resources/signin?view=graph-rest-1.0
+    local_path: input/ms-graph/2026-12-28/api-v1/resource-signin.html
+    media_type: text/html
+  - source_id: ms-graph/api-beta/resource-signin/2026-12-28
+    role: authoritative
+    unit_id: graph-beta-resource-signin
+    url: https://learn.microsoft.com/en-us/graph/api/resources/signin?view=graph-rest-beta
+    local_path: input/ms-graph/2026-12-28/api-beta/resource-signin.html
+    media_type: text/html
+chunking:
+  min_tokens: 600
+  max_tokens: 1000
+  overlap_tokens: 100
+  overlap_min_tokens: 80
+  overlap_max_tokens: 120
+corpus:
+  default: narrative
+  rules: []
