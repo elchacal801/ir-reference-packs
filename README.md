@@ -32,6 +32,8 @@ canonical document therefore reaches every output.
     Well-Architected security guidance; the activity log, resource logs and diagnostic settings; network flow logs
     and packet capture; Key Vault, Storage and Firewall logging; Azure Backup security (multi-user authorization,
     immutable vaults, soft delete); disk snapshots and VHD export for evidence; chain of custody.
+  * `ms-graph` (3 Microsoft Learn pages, captured 2026-12-28): the Microsoft Graph best practices (paging, evolvable
+    enumerations and the `Prefer` header) and the `signIn` resource in v1.0 and in beta.
   * `aws-security-ir` (263 pages, captured 2026-11-25): the AWS Security Incident Response User Guide, the
     Well-Architected security pillar's detection and incident response practices, GuardDuty finding types and
     remediation, Detective, the CloudTrail event and log reference, and VPC Flow Logs.
@@ -47,13 +49,14 @@ canonical document therefore reaches every output.
     analysis, online content, archiving, data integrity, minimization of seizure and report writing; the model
     SOP, Linux technical notes, a myths-vs-facts note and the glossary.
   * Web articles are cited by URL and section anchor, with each article's update time and source commit where
-    the site publishes them. Each article list is generated from the site's published tables of contents. SWGDE
+    the site publishes them. Each article list is generated from the site's published tables of contents, except
+    that the pages of `ms-graph` are listed in its recipe. SWGDE
     documents are cited by document number, version, status, date, section, printed and PDF page, and URL.
 * **Agents** can use the packs through a read-only MCP server (`irpacks serve`, [docs/mcp.md](docs/mcp.md)).
 * **Change detection:** upstream changes are checked weekly and on request, and reported per section with a
   severity. New and removed articles in the tables of contents are reported too
   ([Detecting changes over time](#detecting-changes-over-time)).
-* **Status: `0.1.2`, released as a source release.**
+* **Status: `0.1.3`, released as a source release.**
   * The release is a tag of this repository: code, recipes, source locks, history records and the evaluation. No
     package has been published and no built pack has been distributed; the public candidates under `dist/` are
     local.
@@ -222,8 +225,8 @@ CISA packs (tagged PDFs supplied by the maintainer on 2026-10-25; converted in o
 | **Public distribution** | Candidate: nothing omitted (the cover seal is an untagged image and is never extracted); byte checks passed. **Not published.** | Candidate: the 3 cover seals and logos omitted; byte checks passed. **Not published.** |
 | **Operational readiness** | Not production-ready: no maintainer review; source bytes unverified against cisa.gov. Written for Federal Civilian Executive Branch agencies: reporting deadlines and roles are federal requirements. | Not production-ready: no maintainer review; source bytes unverified against cisa.gov. |
 
-Web packs (snapshot 2026-11-25; `ms-windows-auditing` and `first-standards` 2026-11-10) and the PDF collection
-(2026-10-25):
+Web packs (snapshot 2026-11-25; `ms-windows-auditing` and `first-standards` 2026-11-10; `ms-graph` 2026-12-28) and
+the PDF collection (2026-10-25):
 
 | Pack | Articles | Sections | Elements | Chunks | Images (not captured) | Validation | Public candidate |
 |---|---|---|---|---|---|---|---|
@@ -233,12 +236,14 @@ Web packs (snapshot 2026-11-25; `ms-windows-auditing` and `first-standards` 2026
 | `ms-purview-exchange` | 156 | 1,266 | 12,769 | 1,307 | 245 | 0 errors, 0 warnings | complete |
 | `ms-windows-auditing` | 337 | 335 | 13,650 | 976 | 338 | 0 errors, 0 warnings | complete |
 | `ms-azure-ir` | 73 | 916 | 8,198 | 890 | 153 | 0 errors, 0 warnings | complete |
+| `ms-graph` | 3 | 24 | 143 | 30 | 0 | 0 errors, 0 warnings | complete |
 | `aws-security-ir` | 263 | 1,122 | 13,658 | 1,188 | 70 | 0 errors, 1 warning (2 tables without a header row) | complete |
 | `gcp-security-ir` | 64 | 871 | 10,030 | 990 | 20 | 0 errors, 1 warning (tables without a header row) | complete |
 | `first-standards` | 8 | 343 | 2,889 | 291 | 29 | 0 errors, 1 warning (1 table without a header row) | complete |
 | `swgde-forensics` (PDFs) | 15 documents | 592 | 4,010 | 508 (466 in default retrieval; cover pages excluded) | 12 | 0 errors, 1 warning (tables without a header row) | complete, each document with its SWGDE cover page |
 
-* **Coverage.** Every page the discovery rules selected from the published tables of contents was captured. TOC
+* **Coverage.** Every page the discovery rules selected from the published tables of contents was captured, and
+  so were the three pages listed in the recipe of `ms-graph`. TOC
   entries that are not articles (landing pages, other docsets, broken links) are listed with a reason in each pack's
   `articles.yaml`. Every heading with a published anchor became a section. Headings without one stay in place as
   bold paragraphs, and are counted so that none is lost.
