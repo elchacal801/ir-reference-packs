@@ -5,6 +5,8 @@ contain the code, recipes, source locks, history records and evaluation. Built p
 
 ## Unreleased
 
+## 0.1.3 (2026-12-28)
+
 ### Added
 * **New web pack `ms-graph`** (snapshot 2026-12-28, 3 pages): the Microsoft Graph best practices (paging, evolvable
   enumerations and the `Prefer` header) and the `signIn` resource in v1.0 and in beta. The pages are listed in the
